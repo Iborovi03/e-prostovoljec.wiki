@@ -1,0 +1,1 @@
+Zagotavljanje ustreznego beleženje, kategorizacije, načrtovanja in razporejanja sprememb.
