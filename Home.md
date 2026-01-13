@@ -1,4 +1,5 @@
 #  e-Prostovoljec
+
 1. Predstavitev projekta
 
 
@@ -7,7 +8,6 @@ prostovoljno vključevanje državljanov v vosjko
 ### Trenutni proces in pomanjkljivosti
 - Ročno urejanje terminov
 - Različni sistemi za medicinske izvide
-- Veliko telefonskih klicev
 - Pomanjkanje transparentnosti procesa
 - Fizična arhivacija dokumentacije
 
